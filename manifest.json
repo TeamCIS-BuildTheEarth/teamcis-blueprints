@@ -1,7 +1,5 @@
 {
   "files": [
-    {"trees/cdl1.bp"},
-    {"trees/cdl2.bp"},
-    {"transport/black_car_1_22.5.bp}"
+    { "path": "trees/test_oak.bp" }
   ]
 }
