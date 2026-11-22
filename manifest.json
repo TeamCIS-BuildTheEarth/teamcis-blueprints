@@ -609,6 +609,370 @@
       "sha256": "dc27fa26c703248afaec901d9d0132fc82fa01859e945c6d53f0543d672fa0fe"
     },
     {
+      "path": "trees/Катальпа/катальпа_бигнониевидная_1.bp",
+      "sha256": "866646c7a5c34e8c37b1400f6899212eaf119077d7a73b2114b2fe1a66db5535"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_бигнониевидная_2.bp",
+      "sha256": "b7fcfe99aa4d3d4df1d365fb6acecc7951038d9541775187d5b9942e0073fcf1"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_бигнониевидная_3.bp",
+      "sha256": "9cf6be029d20fa2ddef1b9e11c1eaf4c616114ff78a448889356fd1abbef264a"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_бигнониевидная_4.bp",
+      "sha256": "20dda6494f6b0f7f2b55e0b6c2b0dd2a5e4f288da10a294724fa483657b5833f"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_длиннейшая_большая_1.bp",
+      "sha256": "a75e3375efd0b33903238462d9809a6c2db5e34d24da209424f8277d03a1485c"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_длиннейшая_большая_2.bp",
+      "sha256": "18c9b7d5e8a407fccab5bbccf650db712448940175dce2e3df69ad92316252ae"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_длиннейшая_большая_кривая_1.bp",
+      "sha256": "066ab87c3196d6e220a36abb6729c57c9ba3eb6e2e71842b0a4f0c8879e4682f"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_длиннейшая_маленькая_1.bp",
+      "sha256": "e8a11721d164f3136fb2b0cb331fa3a8520f16779c052f1ce1c19dcd9ff9e240"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_длиннейшая_маленькая_2.bp",
+      "sha256": "a048ade5a88bc8da25d201f09f76966e56311f74d8a0ce680f7fcfdbeb3f3e6a"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_длиннейшая_маленькая_3.bp",
+      "sha256": "836f977197d84a6b5d7ab62d3d0ccc07467177c57402170051b56e8d91196106"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_длиннейшая_маленькая_4.bp",
+      "sha256": "23e4413c0b934cc8701804ee9de86c97ca03dc4d32345caecee0c7b1ce332654"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_длиннейшая_маленькая_кривая_1.bp",
+      "sha256": "48824c9673a6a33a050f35e8a014f3989c00fe9bfa235bf0af56a868440c527a"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_длиннейшая_маленькая_кривая_2.bp",
+      "sha256": "984784ac543a7525d3f8f46061ad0ad8bfca178e8a4d8f29e46a631323d27a39"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_длиннейшая_средняя_1.bp",
+      "sha256": "8290b9c71a5050a66da6b73c88a09506da701da365d2aeaf361d5010fc7bd175"
+    },
+    {
+      "path": "trees/Катальпа/катальпа_длиннейшая_средняя_кривая_1.bp",
+      "sha256": "0ac610fced4a2c44a4b370fa7fe8f93e77efcda57a0677a2f20215dd33ac5b0d"
+    },
+    {
+      "path": "trees/Каштан/каштан_большой_1.bp",
+      "sha256": "9d3a5de0b485a760782bdaf34044b7c912a7ab26dd99bdfbc1bb61c70e7e1e3a"
+    },
+    {
+      "path": "trees/Каштан/каштан_большой_2.bp",
+      "sha256": "4f4b33f7e8a351bcaa684f1eb2db68fd83db801388d8ba0eb98c27f1be9f4958"
+    },
+    {
+      "path": "trees/Каштан/каштан_большой_3.bp",
+      "sha256": "4685d1d72892cedbed20f306e4d7dacec9facbaf4af70c2f940a1d8664fdda3a"
+    },
+    {
+      "path": "trees/Каштан/каштан_большой_4.bp",
+      "sha256": "6f287e47681896a1c33e19a220338bd2ff6967a751b935f45fac056757be7386"
+    },
+    {
+      "path": "trees/Каштан/каштан_большой_5.bp",
+      "sha256": "7095e18ef8c36963970802b3e80e56c1958ce4c6d253d2d33b2d4d4b18eeb546"
+    },
+    {
+      "path": "trees/Каштан/каштан_большой_6.bp",
+      "sha256": "914d9d29dd5c7cde632db8a67fb4dab9400812a70c249a707f7fb16417f0e50f"
+    },
+    {
+      "path": "trees/Каштан/каштан_большой_7.bp",
+      "sha256": "d6de938a285e77ff2416aeb0d1e2cff4dbabc0c5596bd7f959fc86877be5ff6d"
+    },
+    {
+      "path": "trees/Каштан/каштан_большой_8.bp",
+      "sha256": "03c27c2a49344713741f826645d4670b9ed3d8abd83a5705213e4164b2e8b341"
+    },
+    {
+      "path": "trees/Каштан/каштан_маленький_1.bp",
+      "sha256": "b79e0fdf901a1f1d0e19f2f4886a266c53f17f69f4a326b6f44777b12b839f3d"
+    },
+    {
+      "path": "trees/Каштан/каштан_маленький_2.bp",
+      "sha256": "314e647335547ee156ed2e4eaaa82dd71377f0790722ef2c50d39cc079144a03"
+    },
+    {
+      "path": "trees/Каштан/каштан_маленький_3.bp",
+      "sha256": "4a1e3d787fbc7ce97d9f4a34e65fadc3e29420c3ca6e23b6db1a1b167b2d6443"
+    },
+    {
+      "path": "trees/Каштан/каштан_маленький_4.bp",
+      "sha256": "14bd7fdcd6d1fe02da712d947d73b9f42dec2c7e923c6aa0c11238ee21a341fb"
+    },
+    {
+      "path": "trees/Каштан/каштан_средний_1.bp",
+      "sha256": "01da7d8c938de3ff5670f48cbe48a92e9db7c3ad76a79b59ebaf83e2d285df37"
+    },
+    {
+      "path": "trees/Каштан/каштан_средний_2.bp",
+      "sha256": "9e61442e6125c02e3569ed1b71ffdcf201e06b0d7418ade93e8b65298b135b9e"
+    },
+    {
+      "path": "trees/Каштан/каштан_средний_3.bp",
+      "sha256": "f84b688b2dd0b8583c1e757a796427bb6f522fc7b8cf19deb0a306790307b9f8"
+    },
+    {
+      "path": "trees/Каштан/каштан_средний_4.bp",
+      "sha256": "dad73069966dabb789b4459718f48c4002a665e928251edabd04830cbd085df2"
+    },
+    {
+      "path": "trees/Каштан/каштан_средний_кривой_1.bp",
+      "sha256": "a6c5bc4928b064d7c470cbe715e024d91a958a6eb98d0e79d4034a4862de151f"
+    },
+    {
+      "path": "trees/Кедр/кедр_ливанский_большой_1.bp",
+      "sha256": "1f5a6b291fd25fde63e35003280d685076d2fa551d80b444d1d0cea782d40f29"
+    },
+    {
+      "path": "trees/Кедр/кедр_ливанский_большой_2.bp",
+      "sha256": "6105670dade6f67f57dec60e731f5d568728817ebecb8f97f070bb46bf9589ea"
+    },
+    {
+      "path": "trees/Кедр/кедр_ливанский_средний_1.bp",
+      "sha256": "c74423f0e720a821126778e12c8d456ef7228c8bd4914448bc39613fb588a54d"
+    },
+    {
+      "path": "trees/Кедр/кедр_ливанский_средний_2.bp",
+      "sha256": "55dac17fcadfc1ddf4368893460a207af29bfdcbb6a65415db7a54d7d21d3fc8"
+    },
+    {
+      "path": "trees/Кипарис/ckl1.bp",
+      "sha256": "d080adb2f3b8f1edbb28cc39cc76d5ec84b72c26285e5cb14cc36c4778a09d2b"
+    },
+    {
+      "path": "trees/Кипарис/ckl2.bp",
+      "sha256": "cb6a5c57b9ac108576415f343c6bd722409b9c4f3d82f4e0ccd4b22510fe5365"
+    },
+    {
+      "path": "trees/Кипарис/ckl3.bp",
+      "sha256": "8321699e4c6e9a29ae8ad2792c6e100d75b8a66bc18bebba4e67b9ca1558085a"
+    },
+    {
+      "path": "trees/Кипарис/ckm1.bp",
+      "sha256": "35d537f8c5caade4588ded3eebefa82c2b61126f16cbc0a1552afa5f30109c70"
+    },
+    {
+      "path": "trees/Кипарис/ckm2.bp",
+      "sha256": "baa37d434050ec53b88a47c1cc5f676a4bfc63337e4ccbc375c0f42bf2581082"
+    },
+    {
+      "path": "trees/Кипарис/cks1.bp",
+      "sha256": "eedf9b75146e7d39f86b385f6e8f7e44c0b22fbc9de795833d8f4de5c7801075"
+    },
+    {
+      "path": "trees/Кипарис/cks2.bp",
+      "sha256": "76cc64add11daae3342003727a1c841883d02472a04aa84904fd422fcc2ec351"
+    },
+    {
+      "path": "trees/Кипарис/cks3.bp",
+      "sha256": "885e5fd60cafba1b6d8fc0cf48b25ca5d1831b40046fde5285cd94998dc08ded"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_большой_1.bp",
+      "sha256": "18052ac180d534a3140f072cbcc4aea37b3f53c8b3be70ca4ff4349ebcf9b7fe"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_большой_2.bp",
+      "sha256": "43fa2726b8f7e0d3f4e7b77756e468a7dc68d94ac11c0ff9cd6bbebdb9f819d1"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_большой_3.bp",
+      "sha256": "b6a73fcff5c63c548927dcfccd17943efcba743d28ce449d447dad3e03602ac5"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_маленький_1.bp",
+      "sha256": "99cc70e830e39bb7f2246f78a0dfd97d4ae2c0fec57026867dae1b73aca83af4"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_маленький_2.bp",
+      "sha256": "5e9d45c1752ecd5503d65bad9afcb306623a31cf8dc37172f4240e76651f302f"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_маленький_3.bp",
+      "sha256": "bb76c3627e61f85462f0453fcbdabc2efcf169378b3c84cd51edd5ce0caa97b8"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_маленький_4.bp",
+      "sha256": "e937ed1dddae7fc891771335e798355165c1aeb243d99916107453b142921d36"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_маленький_5.bp",
+      "sha256": "d476b6b9f740ce7af7482547ab6451f3b2d399c1e08231d1ca838685b937b936"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_средний_1.bp",
+      "sha256": "b486e05a67c06a145507e049e194fa74bd286df57e9cc1060b4c2db643374aec"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_средний_2.bp",
+      "sha256": "174f0d891c49fbdd507e2e709248253148aface4d3b4e66a0e36efef8aab84b8"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_средний_3.bp",
+      "sha256": "c15c4be2afde0dd2e931c9bb9942f7eb23a00bbf8e886aecccb95ab8516297f6"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_средний_4.bp",
+      "sha256": "174689fe2761c6ca6fe4cc3bcd82d19e6cb70e9e6ed046e56be6718af4e1554f"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_средний_5.bp",
+      "sha256": "b7c0a13f1e658c7a88bdf4c43486957c7cb771b6b7948c5f14c820064d85a1e7"
+    },
+    {
+      "path": "trees/Кипарис/кипарис_раскидистый_средний_6.bp",
+      "sha256": "284d97b1c6f2f60b1dd1378973b8e477ad1f50483573880ee9881fc5f7843cf9"
+    },
+    {
+      "path": "trees/Клён/mintree1.bp",
+      "sha256": "05d7d74ddec2395b99ee99e287a785665585343e73d9626ec52ec69647c34ab3"
+    },
+    {
+      "path": "trees/Клён/клен_красный_маленький_1.bp",
+      "sha256": "a9f909f0862ff0396f3d8476638964dad1f8b34092c2e3655bba4551b151378b"
+    },
+    {
+      "path": "trees/Клён/клен_красный_маленький_2.bp",
+      "sha256": "201761837de89859813c81a32d45db5fe92f1c519464640aef6261455e7f0729"
+    },
+    {
+      "path": "trees/Клён/клен_красный_маленький_3.bp",
+      "sha256": "5ba429f4f89d12f1714eb9f5c44432ac74c9c92dde8d475a4673672cf02b19b2"
+    },
+    {
+      "path": "trees/Клён/клен_красный_маленький_4.bp",
+      "sha256": "83a2db479c7968d4644cfa51f302d4d8d603562a7192491b2e2a91d2e4a3c735"
+    },
+    {
+      "path": "trees/Клён/клен_красный_средний_1.bp",
+      "sha256": "1bd30fdcb7ae2c91bd20ac551ebc99e9dc389eaea21e26f521fae2c047ddd9cf"
+    },
+    {
+      "path": "trees/Клён/клен_красный_средний_2.bp",
+      "sha256": "3644fac7a124273b87a2fd8624a7bb8586810676ee2df3c99a67c9ca62ff252a"
+    },
+    {
+      "path": "trees/Клён/клен_красный_средний_3.bp",
+      "sha256": "d3bd089451d28340727e8159a7c83c680cea15df3306a71f30801e96a4ca099c"
+    },
+    {
+      "path": "trees/Клён/клен_красный_средний_4.bp",
+      "sha256": "4471a4cd917e8e2b5a558f85546d876bf5d6412ee79ef778ab9c9359360fb84b"
+    },
+    {
+      "path": "trees/Клён/клён_большой_1.bp",
+      "sha256": "84dc7a7d7e2a424ceb8fae982bd1f75dd34969aaefd7f08559142113b351d9c9"
+    },
+    {
+      "path": "trees/Клён/клён_большой_2.bp",
+      "sha256": "548e9aa01522908ea84eaca0b293ca362cf2d8c8e60b6a56bced30a8774a89ea"
+    },
+    {
+      "path": "trees/Клён/клён_большой_3.bp",
+      "sha256": "a83e2feaf2b4537e93d3863ee18ae9a3bfc9947c90e58ffb9f93fa94c2729496"
+    },
+    {
+      "path": "trees/Клён/клён_большой_4.bp",
+      "sha256": "ab0a5e0f3e7bde5427edff62a3fdb603e49f55f8d0d68ebb1532d641fd68e81b"
+    },
+    {
+      "path": "trees/Клён/клён_маленький_1.bp",
+      "sha256": "2f85478b9f69520425e942583793b754ca0072a159b8dc95fe1d0e67b63baf15"
+    },
+    {
+      "path": "trees/Клён/клён_саженец_1.bp",
+      "sha256": "0a73dfab594657cfafad0762e7bf0e5a8dfcf63d6343a65e1b015a5bbe954970"
+    },
+    {
+      "path": "trees/Клён/клён_саженец_2.bp",
+      "sha256": "dd6fe6d1a0d9fe09674a7c2658e498269d0f1a65e75fdd4ca30bf21af1ff2d70"
+    },
+    {
+      "path": "trees/Клён/клён_саженец_3.bp",
+      "sha256": "fef462d69822ba20c8939e7eba6888b85a9f7638901de0789809aad2d658bd5a"
+    },
+    {
+      "path": "trees/Клён/клён_саженец_4.bp",
+      "sha256": "3ae05c9601c15d042030ae1d17cec87d3f91e7a0f1dcf7ad77bf0ea085580503"
+    },
+    {
+      "path": "trees/Клён/клён_саженец_5.bp",
+      "sha256": "8d30b9d83fc23dc0b6e7870783f394f01e9571d4544513d50419cb65c72f1a71"
+    },
+    {
+      "path": "trees/Клён/клён_средний_1.bp",
+      "sha256": "14308f096a2a0f37b6131b0e9846c8d7368dfd59126e36de3ae21a1d4dd79e91"
+    },
+    {
+      "path": "trees/Клён/клён_средний_3.bp",
+      "sha256": "02a0b4fa68b2f4d887491bcc9cc58ff3c214d69c3adc01028121a2b1289f1644"
+    },
+    {
+      "path": "trees/Клён/клён_средний_4.bp",
+      "sha256": "fbf0cda6524c34e5b7a0baf356769d3e9e16aa199554b68ff71f129eacd8161e"
+    },
+    {
+      "path": "trees/Клён/клён_средний__2.bp",
+      "sha256": "ffa318615ba1fe7690106525457910bc3eca5a4279f50f28a26b636eb7b7abe0"
+    },
+    {
+      "path": "trees/Клён/клён_шаровидный_1.bp",
+      "sha256": "82dc6446761f849c19b298718788e9ec5bbc6ad727b3cf3531623744ba5d067b"
+    },
+    {
+      "path": "trees/Клён/клён_шаровидный_2.bp",
+      "sha256": "c9f5437610b9135e1da8db998d0908a69948b46d83653cfb68b8c796a3b4edc8"
+    },
+    {
+      "path": "trees/Клён/клён_японский_жёлтый_1.bp",
+      "sha256": "6dd70da392171d8ff0d89ff083ec4c05aa2491834571fdd0c62a37fdf091875b"
+    },
+    {
+      "path": "trees/Клён/клён_японский_жёлтый_2.bp",
+      "sha256": "2f630bb5cd3cae8599fdccb3e39a18050ad5988f419d9092370b0e130e38543c"
+    },
+    {
+      "path": "trees/Клён/клён_японский_жёлтый_3.bp",
+      "sha256": "71698035fbc2ba2ec84dbb278d7148df9bb4724c82a83a028cd9de3cd8b37d8d"
+    },
+    {
+      "path": "trees/Клён/клён_японский_жёлтый_4.bp",
+      "sha256": "c23451ca14695f4d61083d11193a2beefb1c4c3b242fb1b4ca71511606722629"
+    },
+    {
+      "path": "trees/Клён/клён_японский_жёлтый_средний_1.bp",
+      "sha256": "570edbf935190012100e320ed76a5a495fddfbe4c53770e0afe62dcf15f477dc"
+    },
+    {
+      "path": "trees/Клён/клён_японский_жёлтый_средний_2.bp",
+      "sha256": "04e509747d964e75eb16df2b5a01134989fef29301cf82d62ca6732d0cb74711"
+    },
+    {
+      "path": "trees/Клён/клён_японский_жёлтый_средний_4.bp",
+      "sha256": "f04d1560492e67cced2d262d9feb918e52bdac5efca8de09fef6ce37b341fdb6"
+    },
+    {
+      "path": "trees/Клён/клён_японский_жёлтый_средний__3.bp",
+      "sha256": "6f29cfa2ec067b7e3be54dba4598607680b263d4190de61d19e4435cb6b42730"
+    },
+    {
       "path": "transport/Грузовой транспорт/mercedes-benz_lukoil.bp",
       "sha256": "c88864b95ac3965bbb15425a122266a94c2b7453492907b62d1fb43647349623"
     },
