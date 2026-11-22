@@ -1,6 +1,166 @@
 {
   "files": [
     {
+      "path": "trees/Акация/акация_белые_цветы_большая_1.bp",
+      "sha256": "f40d9c4ac247a97291226eddb900865779764a2690e66b750f42a649ebb5e83c"
+    },
+    {
+      "path": "trees/Акация/акация_белые_цветы_большая_2.bp",
+      "sha256": "53515356e1e9506648c778075fe4c874955e425ad1f689fa946d037672a78edb"
+    },
+    {
+      "path": "trees/Акация/акация_белые_цветы_большая_3.bp",
+      "sha256": "9affb1dd54b519f5ca4e813569cdb3865e4badb7e9407bd609f007ba2e71b9d2"
+    },
+    {
+      "path": "trees/Акация/акация_белые_цветы_маленькая_1.bp",
+      "sha256": "ffba29db14dd33535737544bfa53bd5232cbeb6962e3c0b68ea938d12ff0ec54"
+    },
+    {
+      "path": "trees/Акация/акация_белые_цветы_маленькая_2.bp",
+      "sha256": "9208d3b71b35a2aab9ccf6722ab2aeccb1297307eee67d8949b1e3ca98781dcb"
+    },
+    {
+      "path": "trees/Акация/акация_белые_цветы_маленькая_3.bp",
+      "sha256": "30a8df5485fc1879deb17a4bfc8a1a41fa2cc8848d2dfa7e6f1f661f794fb537"
+    },
+    {
+      "path": "trees/Акация/акация_белые_цветы_маленькая_4.bp",
+      "sha256": "c141aef4ac299db1595a245683368bc71edbdc8ec03b2bfbde7243c15184f081"
+    },
+    {
+      "path": "trees/Акация/акация_белые_цветы_маленькая_5.bp",
+      "sha256": "2fec769b311691d782a8935305b649a8f9a74153cdacc047a2ce97b604a4acf6"
+    },
+    {
+      "path": "trees/Акация/акация_белые_цветы_маленькая_6.bp",
+      "sha256": "a433362275787a429df5ac21e111e90a291e647b39ae540ee24844abcbc22ec7"
+    },
+    {
+      "path": "trees/Акация/акация_белые_цветы_средняя_1.bp",
+      "sha256": "8235b1ab7550f02bc7ae6ad36cb3fd5c7d075cc5fede36298a5f692a4996cfc3"
+    },
+    {
+      "path": "trees/Акация/акация_белые_цветы_средняя_2.bp",
+      "sha256": "26f818b7d0cd32912646f906813537cb7c455bebe999c5899ae2688e2929bf82"
+    },
+    {
+      "path": "trees/Акация/акация_белые_цветы_средняя_3.bp",
+      "sha256": "786ebc910ca765722a2debc1661ba8aefa1ad0a3bbd0aa8b77d24dd18f17eb17"
+    },
+    {
+      "path": "trees/Акация/акация_большая_1.bp",
+      "sha256": "92a2d86d6f74ab0ce7f5947a075d56f7c05ec40c7381ea6e96ee7bb46c84b450"
+    },
+    {
+      "path": "trees/Акация/акация_большая_2.bp",
+      "sha256": "5b588b013859dc2a4e9459c5e094da09c5d1a502146f5dd135b6695994e8d9e0"
+    },
+    {
+      "path": "trees/Акация/акация_большая_3.bp",
+      "sha256": "753b1bb7b3d2785454d574e5d9f65517c0865cefb5383971c0f40d15aa44eb77"
+    },
+    {
+      "path": "trees/Акация/акация_маленькая_1.bp",
+      "sha256": "b7cc5fec16591afc37aa744edf022d4c8c7c66dcdbb61b2fc9bb092d4da6d4a8"
+    },
+    {
+      "path": "trees/Акация/акация_маленькая_2.bp",
+      "sha256": "b730b57d5fa00291a2fd13180926be65861f1b27f4180f33e83844980a709a03"
+    },
+    {
+      "path": "trees/Акация/акация_маленькая_3.bp",
+      "sha256": "7eb1816b908fa32beb26be2592f8ecadda8d4cf53056a82933e0696c1db31276"
+    },
+    {
+      "path": "trees/Акация/акация_маленькая_4.bp",
+      "sha256": "c8ad137d4840392803620bf2828d6e28732c8ee6fb75fbe096dbf8132c280aa3"
+    },
+    {
+      "path": "trees/Акация/акация_маленькая_5.bp",
+      "sha256": "7228b93cfb69658746986190163ebf72134647cda741383691a367f2968b1e17"
+    },
+    {
+      "path": "trees/Акация/акация_маленькая_6.bp",
+      "sha256": "32b7347de9fc103a87b4591272c9bf5b15eaeca103df8bb37c6602b82258fe1a"
+    },
+    {
+      "path": "trees/Акация/акация_маленькая_розовая_1.bp",
+      "sha256": "ed5a8710f748f0957a460d1d13674f61386aba98cc07aa49badded4a7a5a76b3"
+    },
+    {
+      "path": "trees/Акация/акация_маленькая_розовая_2.bp",
+      "sha256": "27229d398c4424b3806b441ab7bb695a43ec8d1025f519a7e2317512c371c62f"
+    },
+    {
+      "path": "trees/Акация/акация_маленькая_розовая_3.bp",
+      "sha256": "28f87bdb17ad2752fd7fddae35935c1be32abde7f7cdbed66d1c313c2173c1a2"
+    },
+    {
+      "path": "trees/Акация/акация_маленькая_розовая_4.bp",
+      "sha256": "c45c301108e25e08bf5aeeac49df0cdbf08ecc1260d98bba8c7b3f8003927711"
+    },
+    {
+      "path": "trees/Акация/акация_маленькая_розовая_5.bp",
+      "sha256": "21bbd21094dfd9a5f269b8ade867eb2cc21df389c8c55afa8e46268428a92ec6"
+    },
+    {
+      "path": "trees/Акация/акация_средняя_1.bp",
+      "sha256": "7126d93e0ff2cbb10d4341cbc6c61060e8360fface9874b6b05d1786a1f5cf7b"
+    },
+    {
+      "path": "trees/Акация/акация_средняя_2.bp",
+      "sha256": "bef8bd3db8b5efd2134b0528d054a776b419da685c171cea6d6b1206a3336937"
+    },
+    {
+      "path": "trees/Акация/акация_средняя_3.bp",
+      "sha256": "71a8d646615654415417cde606d2a4eca8cb51f9300d5e792ca140b78fe76d18"
+    },
+    {
+      "path": "trees/Бамбук/бамбук_1.bp",
+      "sha256": "173099accc9c83d2068fdd7fd2d698f53633e23024180caff4883ca2fbef7336"
+    },
+    {
+      "path": "trees/Бамбук/бамбук_10.bp",
+      "sha256": "3de236d7173aa3a3b24ea2019ebce3ae15844cb87a492afe51b1b7a5e1397144"
+    },
+    {
+      "path": "trees/Бамбук/бамбук_11.bp",
+      "sha256": "2a59ea330c6fddb9bc1dd210e80399d104842c4a641b0ffbf73b84bf0b9de808"
+    },
+    {
+      "path": "trees/Бамбук/бамбук_2.bp",
+      "sha256": "a31830ae0a6a7d2983512ab6161271151dae3e6e9b515edfe362219b3d9306f2"
+    },
+    {
+      "path": "trees/Бамбук/бамбук_3.bp",
+      "sha256": "4a10a6d0d217e0946823eaf0d6a8b509d0afac0c79a9bdef751bb10f754ff53a"
+    },
+    {
+      "path": "trees/Бамбук/бамбук_4.bp",
+      "sha256": "bf326d3e0f484d5f3c8487d6f703cb3c4049dad9dd21cddf6f475c0850eb9d7a"
+    },
+    {
+      "path": "trees/Бамбук/бамбук_5.bp",
+      "sha256": "748539bcf773a037a60c55896a5bc22500851e7cbc33d7665d090b36f599f797"
+    },
+    {
+      "path": "trees/Бамбук/бамбук_6.bp",
+      "sha256": "f75cacd1f82316e1d7a251d8df787d35d6c71cd6f1d376bcda2b31acc8481fcf"
+    },
+    {
+      "path": "trees/Бамбук/бамбук_7.bp",
+      "sha256": "ec28a0502390fa8881ba8cce3eefb4726e3516f78f67c4655b347fc4ca45f68a"
+    },
+    {
+      "path": "trees/Бамбук/бамбук_8.bp",
+      "sha256": "55bb4600abf72d375cd4dce9b859b4d87a5ee96722b6c48f3b66ddbc38044b81"
+    },
+    {
+      "path": "trees/Бамбук/бамбук_9.bp",
+      "sha256": "819e4c8b926bbeb71a40c13481f8b41786e4101a1026c643a8abe3cb72060326"
+    },
+    {
       "path": "transport/Грузовой транспорт/mercedes-benz_lukoil.bp",
       "sha256": "c88864b95ac3965bbb15425a122266a94c2b7453492907b62d1fb43647349623"
     },
