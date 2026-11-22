@@ -1,3 +1,276 @@
 {
-  "files": []
+  "files": [
+    {
+      "path": "transport/Грузовой транспорт/mercedes-benz_lukoil.bp",
+      "sha256": "c88864b95ac3965bbb15425a122266a94c2b7453492907b62d1fb43647349623"
+    },
+    {
+      "path": "transport/Грузовой транспорт/scania_s500.bp",
+      "sha256": "855e782dd6938c476ee807ebb6dad3f4babbb7d4bfd3110c1239964b8205a323"
+    },
+    {
+      "path": "transport/Грузовой транспорт/scania_s500_с_прицепом_v1.bp",
+      "sha256": "1d5ae1c93aafe0be4a41c4b12044420abd5ff0be38b804b662b6d45937dbf1cb"
+    },
+    {
+      "path": "transport/Грузовой транспорт/scania_s500_с_прицепом_v2.bp",
+      "sha256": "9a499e7d116dfc0ff46c8959aea44f06557d25509a021b139c06cf00fa3056aa"
+    },
+    {
+      "path": "transport/Грузовой транспорт/volvo_fh16.bp",
+      "sha256": "23e6526d86e6d67346a8bc65299ad91e02bda0383148bce7a101529599d9ee7b"
+    },
+    {
+      "path": "transport/Грузовой транспорт/volvo_fh16_с_прицепом_v1.bp",
+      "sha256": "da266b89926475a06be5903af4bc8d2a161afa5dac5b5a6252666cfa4d8da395"
+    },
+    {
+      "path": "transport/Грузовой транспорт/volvo_fh16_с_прицепом_v2.bp",
+      "sha256": "058989c489206f6777682e9797a0db302581aec4f0c71d5387160167d3e22130"
+    },
+    {
+      "path": "transport/Грузовой транспорт/бензовоз1.bp",
+      "sha256": "aa21fec1fa29c004ac0f78f6a8cd7407c99f876d6972e446108a7fc2a1462b20"
+    },
+    {
+      "path": "transport/Грузовой транспорт/газель_next_ozon.bp",
+      "sha256": "4cd613fb4a64395c9ca0311a20f2e40b78abfb842855e3790673ec3fd8d09fcb"
+    },
+    {
+      "path": "transport/Грузовой транспорт/газель_v1.bp",
+      "sha256": "3f4b8fed1d5e57bb75612e75d7a596e47101a37c4db851c9ce5ea18b3b4230fc"
+    },
+    {
+      "path": "transport/Грузовой транспорт/газель_v2.bp",
+      "sha256": "2af0f40da941e17635dce82386118e98d9ff21bf016a7c7a1c1f7baf79465b6d"
+    },
+    {
+      "path": "transport/Грузовой транспорт/газель_v3.bp",
+      "sha256": "7c9cb91668f935bb7f5f6fed73cc588c5f5d69c863d898bc6a8b00800c50469f"
+    },
+    {
+      "path": "transport/Грузовой транспорт/грузовик1.bp",
+      "sha256": "28aede1fe49f1c4b825df0bbc5865e8d8dac2726d98cb5f542c1eabd4a668801"
+    },
+    {
+      "path": "transport/Грузовой транспорт/грузовик2.bp",
+      "sha256": "c892d2807d4d52a796856c87279be5fd368c113f5ad079bc1ef562bb7a2f2324"
+    },
+    {
+      "path": "transport/Грузовой транспорт/зил-5301_v1.bp",
+      "sha256": "20451619a91a46ebeb502279c3c9280464d40050646592ccc9e81a200691ee56"
+    },
+    {
+      "path": "transport/Грузовой транспорт/зил-5301_v2.bp",
+      "sha256": "13deba637c2030b8e5ccd87836bf1997a4447bbc71cea299d6c1670687122f7a"
+    },
+    {
+      "path": "transport/Грузовой транспорт/зил-5301_v3.bp",
+      "sha256": "ce64453c5e185510922f5e57070077b6d1cf0ff8cba37e64eda843248e7dba88"
+    },
+    {
+      "path": "transport/Грузовой транспорт/зил-5301_v4.bp",
+      "sha256": "70e4b33062c06053c90ef5f9b287efc30e5451d0b82b0060f141e7a7f8a502c3"
+    },
+    {
+      "path": "transport/Грузовой транспорт/камаз-54901_iteco.bp",
+      "sha256": "06a5e26007d606ba21c65953ae846ed8b21ee2f4e3528f6c165cb7fd993737d1"
+    },
+    {
+      "path": "transport/Грузовой транспорт/камаз-54901iveco_s-way.bp",
+      "sha256": "660dbe18de4c47f75d798c64d24207d437c07d89249bd9590fde9ec95446391f"
+    },
+    {
+      "path": "transport/Грузовой транспорт/камаз1.bp",
+      "sha256": "aa52b8f3dcc2f9e92ce854f822f22e274390afab437f857aa956588442ac456a"
+    },
+    {
+      "path": "transport/Грузовой транспорт/камаз2.bp",
+      "sha256": "c725f74d5fa4644739b5a5dfe91255e1591fd2cb5ab07e32bfb5c908a0274d5d"
+    },
+    {
+      "path": "transport/Грузовой транспорт/камаз3.bp",
+      "sha256": "eb5061e3e16d4ece4f5abc630bfb816eddffd44853b0bb0d9dc61f43272d2b21"
+    },
+    {
+      "path": "transport/Грузовой транспорт/камаз_космос-5.bp",
+      "sha256": "020fbf88feaf9d065f79d3c605458bc1f9af77a0b53d7db24e13c357ab118aab"
+    },
+    {
+      "path": "transport/Грузовой транспорт/магнит.bp",
+      "sha256": "616d0c4e9699d6399e07660478a1855886edec59d5a7e93fd958aa87b2a9f10f"
+    },
+    {
+      "path": "transport/Грузовой транспорт/урал_пожарный.bp",
+      "sha256": "5ce81987130be4bcb6f32ed417238755ac34f48e14fa78e02efd313d13232595"
+    },
+    {
+      "path": "transport/Легковые машины/Белые/white_car_1_22.5.bp",
+      "sha256": "58a6ed9e41536a8da41439577b6073fe21005d078f9d2ea38c9826803d3a416f"
+    },
+    {
+      "path": "transport/Легковые машины/Белые/white_car_1_45.bp",
+      "sha256": "54e1f691370e05cf84b592ad88f0f8453f32004f5f74f0edaadb34c03ef680a1"
+    },
+    {
+      "path": "transport/Легковые машины/Белые/white_car_2_22.5.bp",
+      "sha256": "1549057b596d93e71178bc8f75eca3fc8f2418ebbcdca9065f412b60866ab568"
+    },
+    {
+      "path": "transport/Легковые машины/Белые/white_car_2_45.bp",
+      "sha256": "ca2101949b9cfe828f6a5e8dd6364e12cd0e425d23b4b59aea6a81396fc2fec7"
+    },
+    {
+      "path": "transport/Легковые машины/Белые/white_car_3_22.5.bp",
+      "sha256": "303dbd7170ba557347b20e8b30f6a486be0db2bf1bf5bd859fd5861bfc3d4886"
+    },
+    {
+      "path": "transport/Легковые машины/Белые/white_car_3_45.bp",
+      "sha256": "7d22469583b9f759be3f2d0ee7e5a0a8b2e837f880ae8860ad26d419f78950c6"
+    },
+    {
+      "path": "transport/Легковые машины/Белые/white_car_4_22.5.bp",
+      "sha256": "8a73eab6179431211fa6d6447eb2474525cf1161d1e277ab1e49120bfd619059"
+    },
+    {
+      "path": "transport/Легковые машины/Белые/white_car_4_45.bp",
+      "sha256": "481d42b8e6843f0826a03e86bd6d479c78dabf3c91d77578157d26468c8bb0bb"
+    },
+    {
+      "path": "transport/Легковые машины/Белые/white_car_5_22.5.bp",
+      "sha256": "b84f7e275fd45942ea7072219cdf5c8e8a4c17a84a0840efcca7565e19840494"
+    },
+    {
+      "path": "transport/Легковые машины/Белые/white_car_5_45.bp",
+      "sha256": "8206f72efdad4ad73d0404cf9c0d7b6b1f960fd15615778468ac3fa0e6df1974"
+    },
+    {
+      "path": "transport/Легковые машины/Голубые/cyan_car_1_22.5.bp",
+      "sha256": "dcac4476394e817ab47fc5e62d1d0b8e2b2ee23a4ce7975e2d8a0b865248dbd8"
+    },
+    {
+      "path": "transport/Легковые машины/Голубые/cyan_car_1_45.bp",
+      "sha256": "ffb0c71b6ae4c47684c5bc4310b1985304512b2a97ae3f6e2a283c59cf0160b0"
+    },
+    {
+      "path": "transport/Легковые машины/Жёлтые/yellow_car_1_22.5.bp",
+      "sha256": "ebc66faf6e7f2277ce8d59585924a4f08b0e916328ea5f1035a16427739ae827"
+    },
+    {
+      "path": "transport/Легковые машины/Жёлтые/yellow_car_1_45.bp",
+      "sha256": "8fc58bc8aa65e30d696aa1176eee6ff7362280e41413ccfa23bc7910ac28f167"
+    },
+    {
+      "path": "transport/Легковые машины/Коричневые/brown_car_1_22.5.bp",
+      "sha256": "450fa5b7c299580b73295625fdfd06524b1f07079dd68e40da10aa8f1aaa7ada"
+    },
+    {
+      "path": "transport/Легковые машины/Коричневые/brown_car_1_45.bp",
+      "sha256": "5e2dfe78fa94931f08b365e80e3bb5b72cba83b54253777a4fa0c57f559de086"
+    },
+    {
+      "path": "transport/Легковые машины/Красные/red_car_1_22.5.bp",
+      "sha256": "2e8a6bbf1b929a16a82c6bf882a148e85ef09d5029a871b0023364f78edf391b"
+    },
+    {
+      "path": "transport/Легковые машины/Красные/red_car_1_45.bp",
+      "sha256": "4f9bb5c7c80c0768392fa11226beedb4a81d5e6e83acc5b16f09ff2a98f5ffaa"
+    },
+    {
+      "path": "transport/Легковые машины/Красные/red_car_2_22.5.bp",
+      "sha256": "37f7f91fd8a7d693f2a6e501e6416920c54b3098d7d494b59764b0033e460307"
+    },
+    {
+      "path": "transport/Легковые машины/Красные/red_car_2_45.bp",
+      "sha256": "2ff501fe26286e27612779be922744afd560c228a16c33fff35ed737dd5c074b"
+    },
+    {
+      "path": "transport/Легковые машины/Красные/Чёрные/black_car_1_22.5.bp",
+      "sha256": "1775f3c5e52abe36900964d04eaf7af20cc8cfc0e8ec7e4f6a3d580d736e6389"
+    },
+    {
+      "path": "transport/Легковые машины/Красные/Чёрные/black_car_1_45.bp",
+      "sha256": "5397d371d21bc4368ba2cad30a8b69786ac8fd2a5a2442c76d62f29d59673e22"
+    },
+    {
+      "path": "transport/Легковые машины/Красные/Чёрные/black_car_2_22.5.bp",
+      "sha256": "3bae125c861f3139b33ee1e39a6536045a3c70b82f4baf94134b8a3cde819fc4"
+    },
+    {
+      "path": "transport/Легковые машины/Красные/Чёрные/black_car_2_45.bp",
+      "sha256": "d6c853e1ae66c209c552ad1d1d05fda3035606e91a4c6a1814e8476a4e78a2ae"
+    },
+    {
+      "path": "transport/Легковые машины/Красные/Чёрные/black_car_3_22.5.bp",
+      "sha256": "3556ecdd18b5a4f2b4e3faf37d39d3a1e5e84916c7097c11db7ccfba5e82dffc"
+    },
+    {
+      "path": "transport/Легковые машины/Красные/Чёрные/black_car_3_45.bp",
+      "sha256": "11253ca4dc6815e1991b69e494b7d1a4e3e83b263b0a7a1ef01d4cd6ba1b4199"
+    },
+    {
+      "path": "transport/Легковые машины/Красные/Чёрные/black_car_4_22.5.bp",
+      "sha256": "e1dcab1a0f0715fc131fbfdca83ae74262c4aabc8eb614bcd46db5e022d2db96"
+    },
+    {
+      "path": "transport/Легковые машины/Красные/Чёрные/black_car_4_45.bp",
+      "sha256": "55918b2d3b423c28e9b52dbb33428bcbf56295831a6dd1284bdd6acc8b934eb3"
+    },
+    {
+      "path": "transport/Легковые машины/Серые/grey_car_1_22.5.bp",
+      "sha256": "b2d9264dff5c7e04316a1a4d69033dad2b76edaaa02987cac80d87cbb052f80f"
+    },
+    {
+      "path": "transport/Легковые машины/Серые/grey_car_1_45.bp",
+      "sha256": "28304f5360b2dd70756acc04082ca80bc80fea0e0ea122c069d87f5e1758b37c"
+    },
+    {
+      "path": "transport/Легковые машины/Серые/grey_car_2_22.5.bp",
+      "sha256": "9bf10b654e3635bc2818ab2c7197669b039b7b63300653fa3af029162e0a5656"
+    },
+    {
+      "path": "transport/Легковые машины/Серые/grey_car_2_45.bp",
+      "sha256": "ac124d3dfaf107bc9cddaaa1adaf96dcc320d17299136799cc9d107d2253cdaa"
+    },
+    {
+      "path": "transport/Легковые машины/Серые/grey_car_3_22.5.bp",
+      "sha256": "2ec4577539faa8128a9cb7783f77dbb5003a4fb99d84d53d25f578d55ec103d4"
+    },
+    {
+      "path": "transport/Легковые машины/Серые/grey_car_3_45.bp",
+      "sha256": "135d5831024b6c321a1f04b9abbf0d5fe2a80c7714d34a7cae0f4f5b697017c7"
+    },
+    {
+      "path": "transport/Легковые машины/Серые/grey_car_4_22.5.bp",
+      "sha256": "61818e52082cecd53794a63a397770eafe75254f7c43c03ce12612ab05969a66"
+    },
+    {
+      "path": "transport/Легковые машины/Серые/grey_car_4_45.bp",
+      "sha256": "5a3874126afaff354b4864b8b9bc398539a341e8938a4eb70e374f1ec6686130"
+    },
+    {
+      "path": "transport/Легковые машины/Синие/blue_car_1_22.5.bp",
+      "sha256": "f1ce05464a48d6308f0fd66c1d924f5fe9ffc2c3177a77547e2f0fc0472be7d5"
+    },
+    {
+      "path": "transport/Легковые машины/Синие/blue_car_1_45.bp",
+      "sha256": "32789f802f2f347041821abc9f3722bf82f079301b3cb7090212b3cc28e6e43d"
+    },
+    {
+      "path": "transport/Легковые машины/Синие/blue_car_2_22.5.bp",
+      "sha256": "c329788abebd9445cf31ead5ac4faec5429ee4d9fe51398be50329178b96abfb"
+    },
+    {
+      "path": "transport/Легковые машины/Синие/blue_car_2_45.bp",
+      "sha256": "df5358a5c616f1b2562786bd94156a5f847fb8bbb23f689aa5c533bbab4da7e7"
+    },
+    {
+      "path": "transport/Легковые машины/Фиолетовые/purple_car_1_22.5.bp",
+      "sha256": "e1c9f68d9bff45765c4ba4077204fa0ebe85557b5d2a99e620a21f8e03a455c7"
+    },
+    {
+      "path": "transport/Легковые машины/Фиолетовые/purple_car_1_45.bp",
+      "sha256": "7b1c46f7a733a26f2427975cb7df77022342e49ee0fa6ec1c4b763aa4e2ab6b8"
+    }
+  ]
 }
