@@ -1,0 +1,70 @@
+name: Auto-update manifest.json
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**.bp'
+      - '**.BP'
+      - '.github/workflows/update-manifest.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate manifest.json
+        run: |
+          python3 - << 'EOF'
+          import hashlib
+          import json
+          from pathlib import Path
+
+          priority = {"trees": 0, "lep": 1, "transport": 2}
+          root = Path(".")
+
+          bp_files = [
+              p for p in root.rglob("*")
+              if p.is_file()
+              and p.suffix.lower() == ".bp"
+              and not any(part.startswith(".") for part in p.parts)
+          ]
+
+          def sort_key(p: Path):
+              rel = p.as_posix()
+              top = p.parts[0].lower() if len(p.parts) > 1 else ""
+              return (priority.get(top, 99), rel.lower())
+
+          bp_files.sort(key=sort_key)
+
+          items = []
+          for p in bp_files:
+              digest = hashlib.sha256(p.read_bytes()).hexdigest()
+              items.append({
+                  "path": p.as_posix(),
+                  "sha256": digest,
+              })
+
+          Path("manifest.json").write_text(
+              json.dumps({"files": items}, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8",
+          )
+          print(f"В manifest.json записано файлов: {len(items)}")
+          EOF
+
+      - name: Commit and push manifest.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-update manifest.json"
+            git push
+          fi
