@@ -161,6 +161,178 @@
       "sha256": "819e4c8b926bbeb71a40c13481f8b41786e4101a1026c643a8abe3cb72060326"
     },
     {
+      "path": "trees/Берёза/Север/берёза_северная_большая_1.bp",
+      "sha256": "30ce3e5ed2f2f3ed144725b156a345a7f1854c81ea4930d65ecd8a8f2af19919"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_большая_2.bp",
+      "sha256": "2d73aa5865985e0d9e859270d2eb1c6b285e2ea348456dff789a2bda8b39cf9b"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_большая_3.bp",
+      "sha256": "e1b0c0deb6660b4685a7b262bc3dad52d533435ca4f26d353b46fa5f0f9b1835"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_большая_4.bp",
+      "sha256": "3667e6dcf2d5166b82f992b53d1d371930df9dee73c86e5448311cfb71df906f"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_большая_5.bp",
+      "sha256": "edc120917cc4bfb4b51c728888d68803370bfb893a9d2c52e48d9cba3437b3d4"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_высочайшая_1.bp",
+      "sha256": "44455aa10094fc22975d11f22449984a88c163e48d71a408ced50a60fd25e1d7"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_высочайшая_2.bp",
+      "sha256": "6b00f47f1ee518dee12a8213876a754b2cbb343635eb6475e7abcaf1157567cc"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_высочайшая_3.bp",
+      "sha256": "cf5f744c993e7ba7f0c0c28dd5d60b7665bd4faedff9d13f08e6d9b274b95b14"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_высочайшая_4.bp",
+      "sha256": "71fd9436bebb4219c8bdf246f91b472728f6fe4d3a4669561b7bbb308e2905f1"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_высочайшая_5.bp",
+      "sha256": "bb59e71ca3c95f8b32aa565a1c5d1715f4dbe288e0b7f00c5bd783aaa3c86709"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_маленькая_1.bp",
+      "sha256": "29f2eb6d763489c7fb4e7a62796e8cc57aa7b210c4222c7873dc235466e49f76"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_маленькая_2.bp",
+      "sha256": "d6b9dba05cf5834c3d448b4cebefc5d77aff3f3450b1e8f01b04841f13e5abd5"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_маленькая_3.bp",
+      "sha256": "2bc66c82391ade0c6461638ba22a0ec7a6a558da5fdfb4df7a84886d837537db"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_маленькая_4.bp",
+      "sha256": "019f9ccc8c7c6d7732b7c38f9cb73fa29e9e2309dc1cda741e375fb5f1db6b4d"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_маленькая_5.bp",
+      "sha256": "4cf46058b99267ec7a315d355140bab15cef8df02d6e1e40fae377a95de35561"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_средняя_1.bp",
+      "sha256": "ed865dbd867d5e7407c85d2248db5f8be066e95adc2ff637f18165e758c73f1a"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_средняя_2.bp",
+      "sha256": "c91a904ee697339001cf7f29dea88a9543c2721d6ada29f1bc19b98286c63c77"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_средняя_3.bp",
+      "sha256": "ddbc1438fd4ae4bb0c5ce35e949222833d2d8e8e23e1a245f375b3523f641a45"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_средняя_4.bp",
+      "sha256": "d3553492025f52a800c13f86f8da3fa1f514458c374c5b66d91609f8ab5c6392"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_тонкая_1.bp",
+      "sha256": "cee3e4d8932692e98dd84520f8f7ed1be3b4e77f72b4f92eb5086bc5f814d6e3"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_тонкая_2.bp",
+      "sha256": "6e88536b97b9fb11d0b0e3476f92e34d2cacc8a39c5cabfaf2b50d31200590af"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_тонкая_3.bp",
+      "sha256": "6da52929d8194d6be3f410b84b680815c2ed9d2c5df7a3a0b466e4797b851907"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_тонкая_4.bp",
+      "sha256": "70a949c370d02b8ebeb1cef3034bfbfeadeceff79f6dff82c88b9f59280179cf"
+    },
+    {
+      "path": "trees/Берёза/Север/берёза_северная_тонкая_5.bp",
+      "sha256": "bec1dc19eda0fe9b42162bf6692e8039cc3c27ae4af6796c67bcbf53bddf3829"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbl1.bp",
+      "sha256": "e97bf4ac0073d37b26a718b41d0f7face935c174982fe63112bbb6e3bd641f15"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbl2.bp",
+      "sha256": "40b24b24b536ed35664f25e668a1555340cc0aafebb85b9362f1fcc8c6d4e11a"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbl3.bp",
+      "sha256": "1e20713cbe47bbd41ea85697125607dda35a51fbb6954dc6673c9fd68f189aff"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbl4.bp",
+      "sha256": "3584f6dece27ec9f1c117dc28a68cd1d554a00e13797f5880c70ea674d2f2b2d"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbl5.bp",
+      "sha256": "f8bae87cc6b908ff11821e06daad3573e5543bd433f01c732a31d3a140c7158c"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbm1.bp",
+      "sha256": "7f508364bf0a2c17e7d37b6ff9ffa0f4050b2ed469b2ced44035f747c8de9641"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbm2.bp",
+      "sha256": "606c76e6cf88932961790e1a5b69f5e410b1da4a1442d0d2b266e4c694f5f5f7"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbm3.bp",
+      "sha256": "aefe34e70b52c3d35fe19168d3e323072c8c5b9dd5479615a96da43b74017dac"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbm4.bp",
+      "sha256": "c0d768a12165e16dda009e2f90bc3d865886f90fcafdda6955cc2cf19ef402c0"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbm5.bp",
+      "sha256": "45a542b3cf05760eef9417c134aaa75bb221daabee6f18815286d8fead8c4f26"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbm6.bp",
+      "sha256": "739e0ad95d863cca0a62618032d0abe3afd2c879505b97f5de947b5dccbc5375"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbs1.bp",
+      "sha256": "622160b85a74ebf0edb294cfc268bf92d17ef4ada6fe23a14ca6001280d322dc"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbs2.bp",
+      "sha256": "77d2d7155315fce59befe940688a35a29db9cc106c608614bdab6f088892b950"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbs3.bp",
+      "sha256": "63ecd148c590a7996c64418721cf1c48b89503a0e318733cabcb7a47e9cabff1"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbs4.bp",
+      "sha256": "79cdb5574ea6afdbc1f7cbec53e5f999febdd27029032905dcb993a999029c1c"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbs5.bp",
+      "sha256": "a3e9cb267d89aee79ec2cb22130b20cb483a8631034c29fbb6d6111badf9c11a"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbs6.bp",
+      "sha256": "a5b9d9c7540f033ed82c22e618da1baf4ff53dbda6bed1848e4fdb28d55f7955"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbs7.bp",
+      "sha256": "69863e103915d3490bac98c11a72ed4773cb82dfb00f9d5eb9fe32809b318170"
+    },
+    {
+      "path": "trees/Берёза/Юг/cbs8.bp",
+      "sha256": "b34e904922968e7a9a4a34f86584257b95af202ac752a92335ff7dca23ecd5b5"
+    },
+    {
       "path": "transport/Грузовой транспорт/mercedes-benz_lukoil.bp",
       "sha256": "c88864b95ac3965bbb15425a122266a94c2b7453492907b62d1fb43647349623"
     },
