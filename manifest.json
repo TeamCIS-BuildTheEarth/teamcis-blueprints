@@ -2001,6 +2001,170 @@
       "sha256": "9618f1b18bf3151b0a5d8835478333d887ea436f5e2691399a1aa2c573892c44"
     },
     {
+      "path": "trees/Тополь/ct1.bp",
+      "sha256": "4152be550acc1fbce43a76f16ae145ee8ef32be29f68b2cf8780b11874ef9d2a"
+    },
+    {
+      "path": "trees/Тополь/ct2.bp",
+      "sha256": "7486203bfcf571fcc29052b1a9e5d6b7c0d3245cb488ae3e41e4ba3a60b2738a"
+    },
+    {
+      "path": "trees/Тополь/ct3.bp",
+      "sha256": "354b13f8b756dcaa91221664e576b081c5e7f4834d1893f1903629ec112afea3"
+    },
+    {
+      "path": "trees/Тополь/ct4.bp",
+      "sha256": "550e5017ebc975b8ae9810ffad7e86aabfaff452b987192ab274542bf791163b"
+    },
+    {
+      "path": "trees/Тополь/ct5.bp",
+      "sha256": "1b971837b7d5f2fc07490a157a51f9d45d6646d6c00465d5126fbb8ffe077c7e"
+    },
+    {
+      "path": "trees/Тополь/ct6.bp",
+      "sha256": "5f3c813d5efa8adde41426ce9f09e6e6e3edd1ad76c02f127d72238323079542"
+    },
+    {
+      "path": "trees/Тополь/ct7.bp",
+      "sha256": "9673674bc0ea4bdfc4281ebeeda8eb05988c48e184378f9b3bb423b9b2a54b2a"
+    },
+    {
+      "path": "trees/Тополь/тополь_белый_зелёный_1.bp",
+      "sha256": "e40fb701b527281fbacffb047dc25159687d4183648d038732ae7ad4a3b62882"
+    },
+    {
+      "path": "trees/Тополь/тополь_белый_зелёный_2.bp",
+      "sha256": "c6b276473ca2c8083d45437d556eeddd3917c94f34ae10a94ace7efe7ebdb7fa"
+    },
+    {
+      "path": "trees/Тополь/тополь_белый_зелёный_3.bp",
+      "sha256": "3ff6303f97e902ad5f869156d5350c320154341afbeed1dbaa82fe739927c999"
+    },
+    {
+      "path": "trees/Тополь/тополь_белый_зелёный_4.bp",
+      "sha256": "b6e905d8cfb3e0892cb926f97369ef2e7a0985d9f5fdc73b5e4350f73fa4f8a6"
+    },
+    {
+      "path": "trees/Тополь/тополь_белый_зелёный_5.bp",
+      "sha256": "aef9dfb56c1ad9f6d6ce0f3807938b7efcf6a5491c94f90215acfa8b6377129b"
+    },
+    {
+      "path": "trees/Тополь/тополь_белый_зелёный_6.bp",
+      "sha256": "0a15796fc4b46c8070436330fb1fafa922413a29d43b12332f6c8531941316f5"
+    },
+    {
+      "path": "trees/Тополь/тополь_белый_серый_1.bp",
+      "sha256": "db828f4d5158c571930627d68b255f0c454846dcbc3b1b70296af0ef74517deb"
+    },
+    {
+      "path": "trees/Тополь/тополь_белый_серый_2.bp",
+      "sha256": "94cc870404447c8d299eb27158170154bfe5aeadc0b0864fb4ca61d7ce2e4667"
+    },
+    {
+      "path": "trees/Тополь/тополь_белый_серый_3.bp",
+      "sha256": "4862179742553af96b429e30ee44ec36e9910c12ef3abd7d2828a1e2bf630fcb"
+    },
+    {
+      "path": "trees/Тополь/тополь_белый_серый_4.bp",
+      "sha256": "455d358d3411f1a5b0d82161712771d778c4d6cf6bd35972a03ddb247e04a058"
+    },
+    {
+      "path": "trees/Тополь/тополь_белый_серый_5.bp",
+      "sha256": "276a59c06e34041998546fe6ef74b3a4708279ce82f5a36178031c3409245bfb"
+    },
+    {
+      "path": "trees/Тополь/тополь_белый_серый_6.bp",
+      "sha256": "6721f9c2231f04479c41332d943156ae4b2105450d9913cebaa08ec7d61478ff"
+    },
+    {
+      "path": "trees/Туя/туя_1.bp",
+      "sha256": "d3336b876b931e6f5bce4f7fe9ec85632a6a39259dc532f98874ca2cdb82653b"
+    },
+    {
+      "path": "trees/Туя/туя_2.bp",
+      "sha256": "da9ee1e70836932a4f93e07c3c459fdfbf7dadd961844478096da9962e89c00f"
+    },
+    {
+      "path": "trees/Туя/туя_3.bp",
+      "sha256": "400ea909dc99bde3c033d1d6f57015d162745c6b9a0030f2d19d7c0fb12838b1"
+    },
+    {
+      "path": "trees/Туя/туя_4.bp",
+      "sha256": "0dd1b9b83025195db97617d7e9bce1e0c775ea2ddadf833c069854b6d63d4365"
+    },
+    {
+      "path": "trees/Туя/туя_5.bp",
+      "sha256": "73e5de1f902ad5154064355ea3a1c999e8d65825dc0c27d828d7183a4d9ca1c4"
+    },
+    {
+      "path": "trees/Туя/туя_раскидистая_1.bp",
+      "sha256": "86930f0588e37110d4f10e421150e60015e66cc8a9bfd1d39950acf4a1ec1a4c"
+    },
+    {
+      "path": "trees/Туя/туя_раскидистая_2.bp",
+      "sha256": "58d07973f77ddf78dd3d766946d9839fca4a5af17791a0fc6d67900443b249d7"
+    },
+    {
+      "path": "trees/Туя/туя_раскидистая_3.bp",
+      "sha256": "e4eaeeb337f6f3c8cd5ccb0e6fa225f33e4424cde0137263756302bea6782390"
+    },
+    {
+      "path": "trees/Туя/туя_шар_1.bp",
+      "sha256": "6e595b5262b6865bf4a36b7979cec16f7421de5e40c75fef49debc4db165bd28"
+    },
+    {
+      "path": "trees/Туя/туя_шар_2.bp",
+      "sha256": "acb654711c6496dde998a0d9f1d1366fb7e01887fd540d80476782638510043c"
+    },
+    {
+      "path": "trees/Туя/туя_шар_3.bp",
+      "sha256": "aded907abf4f6e28cb4b368ac78ef6679420ce016367feada80d311b80a09e88"
+    },
+    {
+      "path": "trees/Туя/туя_шар_4.bp",
+      "sha256": "36fdf866bfce23ba142b27b5ce17856201eabd5b12235715fd578d25a48b01db"
+    },
+    {
+      "path": "trees/Ясень/ясень_большой_1.bp",
+      "sha256": "1113276b17fdcfde6a9f433c6dadcbfa0d17b01558b6d1ee23698fb4b5c4ebbd"
+    },
+    {
+      "path": "trees/Ясень/ясень_большой_2.bp",
+      "sha256": "e7cd63a0915e07c14673b28683159782e4f9d6d618b7d872f2a0677ab882fa1c"
+    },
+    {
+      "path": "trees/Ясень/ясень_большой_3.bp",
+      "sha256": "da9f1da05a5fa75078d8c133e964013397fc3d41868c62b0fa35a00c1ad25be2"
+    },
+    {
+      "path": "trees/Ясень/ясень_большой_4.bp",
+      "sha256": "cc0f9ca61a458c35907912c26314be512f7ec004cbf13c2783b8be8f498c322c"
+    },
+    {
+      "path": "trees/Ясень/ясень_большой_5.bp",
+      "sha256": "e47e6701f79e0cc44c14e693e57951f900d1351ded14d2a3460ec2814e425b0e"
+    },
+    {
+      "path": "trees/Ясень/ясень_маленький_1.bp",
+      "sha256": "34ac7fa99f07c14b860172814a66a55e1e6913236f29bcb87d1ea3d05b09e540"
+    },
+    {
+      "path": "trees/Ясень/ясень_маленький_2.bp",
+      "sha256": "a2349f58222feafca0b0c7e2845fcfa6c17b8c39f351087cdf6e79892cd10c90"
+    },
+    {
+      "path": "trees/Ясень/ясень_маленький_3.bp",
+      "sha256": "ffe2f7f77baf12a23e5cd8cde09e0a1fb87594885705386e20dbecd45f49ee3b"
+    },
+    {
+      "path": "trees/Ясень/ясень_маленький_4.bp",
+      "sha256": "322263743859e4d7bbcd80f06ab9e77b07257dfdb9461b4747595ebcb8556426"
+    },
+    {
+      "path": "trees/Ясень/ясень_средний_1.bp",
+      "sha256": "d2313fec9c732c5b32633e65d56193efcd3489b8b54322cd34bee9dd7218316e"
+    },
+    {
       "path": "transport/Грузовой транспорт/mercedes-benz_lukoil.bp",
       "sha256": "c88864b95ac3965bbb15425a122266a94c2b7453492907b62d1fb43647349623"
     },
