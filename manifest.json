@@ -333,6 +333,282 @@
       "sha256": "b34e904922968e7a9a4a34f86584257b95af202ac752a92335ff7dca23ecd5b5"
     },
     {
+      "path": "trees/Дуб/cdl1.bp",
+      "sha256": "86dc1c50541e9bedfeec4e7c363bfd5a73be45028bcad50351d32184a26b7566"
+    },
+    {
+      "path": "trees/Дуб/cdl10.bp",
+      "sha256": "690c86fe5648d6fac75eaf458154955c623faf14734b605a7a5315e4c9451f51"
+    },
+    {
+      "path": "trees/Дуб/cdl11.bp",
+      "sha256": "91adc8e51e89021d37232dfe101ba1c38698c4749bb23209ed2253ea2f56dc7b"
+    },
+    {
+      "path": "trees/Дуб/cdl12.bp",
+      "sha256": "d634c7f8e2d25e5f5aa1bee9572c1bf0e999a783e305e0c4f96b26c9dafb10a8"
+    },
+    {
+      "path": "trees/Дуб/cdl2.bp",
+      "sha256": "e8201d60d8e73d64d1eee0bb1596e45dff85e30bf203a2a2a867dd23681f7fb9"
+    },
+    {
+      "path": "trees/Дуб/cdl3.bp",
+      "sha256": "689f482ef115c055737dc08e949bfdb45a32a06a7cb93c8e7d2d237a475612ed"
+    },
+    {
+      "path": "trees/Дуб/cdl4.bp",
+      "sha256": "12e59bbf52d40d9282e563dad1efdc78228754f528795e5bab0b15b3e43f2d46"
+    },
+    {
+      "path": "trees/Дуб/cdl5.bp",
+      "sha256": "256b84a49e16201ff0fa3b2d7085d6dac6eae2da436cbacaa349e7d89eb5bc3f"
+    },
+    {
+      "path": "trees/Дуб/cdl6.bp",
+      "sha256": "8b499e7372867edb2f19969bb557fc2c46742a78404c359e98f7e559358d3de4"
+    },
+    {
+      "path": "trees/Дуб/cdl7.bp",
+      "sha256": "890bacf193218bbeebcbca9e398f07df65f4444477e0905fe1fd85665318ba78"
+    },
+    {
+      "path": "trees/Дуб/cdl8.bp",
+      "sha256": "de220658410b57345850eb90415e3bfff3b5d9beefbd412b305e564945357dee"
+    },
+    {
+      "path": "trees/Дуб/cdl9.bp",
+      "sha256": "ca2862dfa29f59b3b8ddda03813368a54dfb96ce7870877dbc603784dff87ada"
+    },
+    {
+      "path": "trees/Дуб/cdm1.bp",
+      "sha256": "5c8de6a98ba101df878b039118b422b5cb2e84854ed209b1770048c4bb203f74"
+    },
+    {
+      "path": "trees/Дуб/cdm10.bp",
+      "sha256": "a5fdb23154c0e01daf746aeec79286484015501174a71c571a1f74730cc83748"
+    },
+    {
+      "path": "trees/Дуб/cdm11.bp",
+      "sha256": "9cb385b4541d4f2e1c3d243c4826d15eee8272b16ecc8215d700a1f379f8434a"
+    },
+    {
+      "path": "trees/Дуб/cdm2.bp",
+      "sha256": "ba27d014bfc3924738305d45b3c8fa27e5fa54a4fc534323c317b5037d2c413c"
+    },
+    {
+      "path": "trees/Дуб/cdm3.bp",
+      "sha256": "a811ff857450ba5613e1504b847da8d29e58728520aefe957eeca0543dae4821"
+    },
+    {
+      "path": "trees/Дуб/cdm4.bp",
+      "sha256": "c217c761a2b84297dc6ecae8570308aa5d9e8ef726d0efbeeb0127b1573e7689"
+    },
+    {
+      "path": "trees/Дуб/cdm5.bp",
+      "sha256": "7deaa0aec3a6193bfeb24cfc79be35e0e36c8819de1dc888389b42438707218c"
+    },
+    {
+      "path": "trees/Дуб/cdm6.bp",
+      "sha256": "897b6c4b0b1472d4f4b701bd49fa23343ccd8a512afa4c564febffec63464fc1"
+    },
+    {
+      "path": "trees/Дуб/cdm7.bp",
+      "sha256": "9729911ad3817469fb2050ba5dba4b3f6d9025d125712a62aeedec1dd8e3865e"
+    },
+    {
+      "path": "trees/Дуб/cdm8.bp",
+      "sha256": "722a00d5bb46e17cbec9600defb0d6891283d1b7150c26da8500c60288cdf248"
+    },
+    {
+      "path": "trees/Дуб/cdm9.bp",
+      "sha256": "55deef685d214ee849a9789d17ac56c37eddd300bf15a47f4b843367e4dc7587"
+    },
+    {
+      "path": "trees/Дуб/cds1.bp",
+      "sha256": "21f9c128400d29b3a8281ed26856800c7e84ed05365d618223dce38952bb40a3"
+    },
+    {
+      "path": "trees/Дуб/cds10.bp",
+      "sha256": "734a1e13163db9bad7d98004e4be3e2d33b44b5ebbe1a850072e85d658f9fab6"
+    },
+    {
+      "path": "trees/Дуб/cds11.bp",
+      "sha256": "1ce15d780bb2fa5e06eea18d9425c477ef6a1f90fde17ecdb657ebf7eb980180"
+    },
+    {
+      "path": "trees/Дуб/cds12.bp",
+      "sha256": "0d16bf38e60ca22f2ee7757877b1248bdc78dbea9032c1d64f2f6a649c6af2da"
+    },
+    {
+      "path": "trees/Дуб/cds2.bp",
+      "sha256": "2cb92035382e925655b40989b6801e9b6cf84a9b1d9dbc1e675a79cabb4b12d9"
+    },
+    {
+      "path": "trees/Дуб/cds3.bp",
+      "sha256": "faae0312a5e3783f7a9677b6444f96c4a2d742e71392836a0524a74461a84cae"
+    },
+    {
+      "path": "trees/Дуб/cds4.bp",
+      "sha256": "ae76ff5345698adde715defa42e09db728d83c5e0b2a495dd59b17e4f1ec5327"
+    },
+    {
+      "path": "trees/Дуб/cds5.bp",
+      "sha256": "8925d463dd7850bf53644c83e92a62512a64fbc8c7686b88dfbe86850714ae87"
+    },
+    {
+      "path": "trees/Дуб/cds6.bp",
+      "sha256": "e15c0ee6e06d5e6e0f0713af2cbc8b6ef12ec387c97666454621d7f6b9b65b2c"
+    },
+    {
+      "path": "trees/Дуб/cds7.bp",
+      "sha256": "69bf5f19b65a17c8bbc00f800de23fef1634f0ecb2d8d78a9acb3f8c08354069"
+    },
+    {
+      "path": "trees/Дуб/cds8.bp",
+      "sha256": "6eeeb8e5cb2bef4d1f78768e3f5d9ae38aefa0bf03e4d2323bd99ec39edb9583"
+    },
+    {
+      "path": "trees/Дуб/cds9.bp",
+      "sha256": "0156dbfce2fe8e4689c65b297c78e65a0c8051ba5eb6e4cae4769d8ea046d724"
+    },
+    {
+      "path": "trees/Дуб/cdxl1.bp",
+      "sha256": "d08df01759e39d8eda32791b101ee384e5468e162b8d3111eeba8e280ebce76d"
+    },
+    {
+      "path": "trees/Дуб/cdxl2.bp",
+      "sha256": "b74eaaef960fcc2fae9a6db0fdf0010f5f57362867db34bffb4b324a6f41be05"
+    },
+    {
+      "path": "trees/Дуб/cdxl3.bp",
+      "sha256": "0ad06f9a195faf05790736b5dbf6ea802d952926c73927cde928ed89a0dd1f8d"
+    },
+    {
+      "path": "trees/Дуб/cdxl4.bp",
+      "sha256": "430736f2daab2313779b25c4dd1586cc101fc51ecfd16dae5718e86147dda54c"
+    },
+    {
+      "path": "trees/Дуб/cdxl5.bp",
+      "sha256": "1c023c0d0f7bc8b13aad6db597e3ec779d7b56acdf8490395415399ce193e9e9"
+    },
+    {
+      "path": "trees/Дуб/cdxl6.bp",
+      "sha256": "73edda1181005cf96593310d3b818c948ea37fc02ec7fa50860b98e29b51f65a"
+    },
+    {
+      "path": "trees/Дуб/гигантский_дуб_1.bp",
+      "sha256": "5b7e93c657898e2060793cc13bc642475a8e4adb894b60afd086c5d337931b8d"
+    },
+    {
+      "path": "trees/Дуб/гигантский_дуб_2.bp",
+      "sha256": "a98c2f843f13c8672a3ee3defbdff490f7e41ddaa9ff7ce22c5fa72c6d1b7c29"
+    },
+    {
+      "path": "trees/Дуб/гигантский_дуб_3.bp",
+      "sha256": "0fe52e020d4c64f5d763f867b3d28be30793420e6edd9b05737d6cfe5b805ff3"
+    },
+    {
+      "path": "trees/Дуб/дуб_гигант_дохлый.bp",
+      "sha256": "0ea312528471108ecec044403d25bd29c701453e12d218679a2d9591cc643ee8"
+    },
+    {
+      "path": "trees/Дуб/дуб_колоновидный_маленький_1.bp",
+      "sha256": "7ae4c33810d6f30dad37e6af4ab13a93f1de8dcc73638da6516e67749c20cda1"
+    },
+    {
+      "path": "trees/Дуб/дуб_колоновидный_маленький_2.bp",
+      "sha256": "e201f6a9c1826b76c584de8d1f657cb2e687033f06ee84be84ccf5479f58f8fc"
+    },
+    {
+      "path": "trees/Дуб/дуб_колоновидный_малый.bp",
+      "sha256": "233137e6d6610db72584e7959a951be34b641fda38374d67d6513a21ae9fd850"
+    },
+    {
+      "path": "trees/Дуб/дуб_колоновидный_средний.bp",
+      "sha256": "1f4cb753e52d72ef2373403526f4b8406dea3785c2c084d1b8dd7d94f348bbe1"
+    },
+    {
+      "path": "trees/Ель/cel1.bp",
+      "sha256": "eeb41476061e0ae3e040a9b7d3bbd905f94b7cf028657dbc288fcc860d9e1126"
+    },
+    {
+      "path": "trees/Ель/cel2.bp",
+      "sha256": "fbfe25b46d04ae417eaf7893b711266822dd548a94db47bda1b1a4668c63f3c5"
+    },
+    {
+      "path": "trees/Ель/cel4.bp",
+      "sha256": "968e0ea893a18644891207921556dca34d93bacf88009146ea1e894a1ea6274c"
+    },
+    {
+      "path": "trees/Ель/cel5.bp",
+      "sha256": "26cb4feebb08671f890cc788008ccdc3a108577bf57309669416d0e58771feb6"
+    },
+    {
+      "path": "trees/Ель/cem1.bp",
+      "sha256": "bbb77585ba9db4f9105b9a27b112a93293948a9a327a86792d78afa26e56b935"
+    },
+    {
+      "path": "trees/Ель/cem2.bp",
+      "sha256": "208b69552bd0fc262b1b8eec1240304232725f9c984e141e79b9f0e92c505046"
+    },
+    {
+      "path": "trees/Ель/cem3.bp",
+      "sha256": "a0455405c276a205d6841c6e9b867ef704eb8fe3b7fd06634f6b1896b8da1e6b"
+    },
+    {
+      "path": "trees/Ель/cem4.bp",
+      "sha256": "1450d1d94a6618bb5e8d7b09bd30ce18f8dc171ee5b29e748cacf6ad6cede296"
+    },
+    {
+      "path": "trees/Ель/cem5.bp",
+      "sha256": "1abe06c14bad46c5b7ab52e3e095578cb51a0160963190125893ea8971653882"
+    },
+    {
+      "path": "trees/Ель/ces1.bp",
+      "sha256": "8f88a8d62f1ae1fadc1d777de48ccef7b0b96e873cf02c6ca95509027c2505ea"
+    },
+    {
+      "path": "trees/Ель/ces2.bp",
+      "sha256": "0969b0981bc6b6ffbcea15b2f0a8425ca1205ae8ab7a6099f61d40bb76121901"
+    },
+    {
+      "path": "trees/Ель/ces3.bp",
+      "sha256": "615465a635b4c9b0a872f02ab0bdf6cf6a3cd97a0e0f72f7fd9bb52e047d6bfd"
+    },
+    {
+      "path": "trees/Ель/ces4.bp",
+      "sha256": "648739239a56d9b9f053185b4c21d5b58578d5d06cb6cf441581aedbd36a9585"
+    },
+    {
+      "path": "trees/Ель/ces5.bp",
+      "sha256": "f0e4c40c1a33b1e37bfbe093fe18873389cf0105bddac73384d3f8d4f11ee64f"
+    },
+    {
+      "path": "trees/Ель/ces6.bp",
+      "sha256": "7b0b30485acaba86c04560b3f1b67d2f40d01543f59bb68d32abd8c72ef662ae"
+    },
+    {
+      "path": "trees/Ивы/cl1.bp",
+      "sha256": "ba1ae3d9a4b06c13d2f589f7f0cebe42298c07e8d13fea5196c128cdf07143c8"
+    },
+    {
+      "path": "trees/Ивы/Ветла/ива_ветла_маленькая_1.bp",
+      "sha256": "63044b30dd957575bd1aa433d0f2ed014414676135d2c18c6d8258e524ab9a9a"
+    },
+    {
+      "path": "trees/Ивы/Ветла/ива_ветла_маленькая_2.bp",
+      "sha256": "64dbca95b49ca4fb9686e38862eed9d20c474f084e0f084a30082fed8ff93701"
+    },
+    {
+      "path": "trees/Ивы/Ветла/ива_ветла_маленькая_3.bp",
+      "sha256": "1b9588e3de3ee7891bf46a8bd469678b95e8d8e97aa5e59d93ff7777738698f9"
+    },
+    {
+      "path": "trees/Ивы/Ветла/ива_ветла_маленькая_4.bp",
+      "sha256": "dc27fa26c703248afaec901d9d0132fc82fa01859e945c6d53f0543d672fa0fe"
+    },
+    {
       "path": "transport/Грузовой транспорт/mercedes-benz_lukoil.bp",
       "sha256": "c88864b95ac3965bbb15425a122266a94c2b7453492907b62d1fb43647349623"
     },
