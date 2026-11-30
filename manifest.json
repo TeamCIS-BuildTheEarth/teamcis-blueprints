@@ -2165,6 +2165,90 @@
       "sha256": "d2313fec9c732c5b32633e65d56193efcd3489b8b54322cd34bee9dd7218316e"
     },
     {
+      "path": "lep/1у35-2+10.bp",
+      "sha256": "4b2146f06901ea806bf03abbb02b57e2642bc25c6c0bdf5b8a03af83ff026680"
+    },
+    {
+      "path": "lep/1у35-2+5.bp",
+      "sha256": "50e8dbea4d44e8482f909e5f269283f5c65b9ed113ec2ff6bc1e304a6d10d486"
+    },
+    {
+      "path": "lep/1у35-2.bp",
+      "sha256": "b294158501c3d06dd65a4489557c4ad96ce9aebe654e416c25379bc9d2bd0996"
+    },
+    {
+      "path": "lep/test2.bp",
+      "sha256": "08e7a67f9f21e2acc62e6a0e3bbc8e7889836cca77e5b3f7ecb0d82ea0f22751"
+    },
+    {
+      "path": "lep/п110-2.bp",
+      "sha256": "aba6bb1ee46e45d54eeaf6e73fb42445f73d6f4be61a6415bb3c699412b0206c"
+    },
+    {
+      "path": "lep/п35-1.bp",
+      "sha256": "e7d8c1e9fb9f4f817488941d0658927bf26c2e8781b8d29e373841ef46f7452d"
+    },
+    {
+      "path": "lep/п35-2.bp",
+      "sha256": "a6b18bfa90f44c4be46d8d7561dc2ac6cdb03c976e845b8340fa811bf2b58ffe"
+    },
+    {
+      "path": "lep/пм110-2.bp",
+      "sha256": "930f2689524f3e9b3f943b69607ecab5da5e5253a6ce93a8add60ac685494001"
+    },
+    {
+      "path": "lep/пм220-2.bp",
+      "sha256": "41f4804a836a56f33f39929f9cc3f4b2bdd27012479b473ba21a364622ab64a9"
+    },
+    {
+      "path": "lep/пмг110-4.bp",
+      "sha256": "ce662c85feb102f550c3dfa3478cf84e10a9364c32411cbf8e609af61e7871f7"
+    },
+    {
+      "path": "lep/пс35-2.bp",
+      "sha256": "51098fe2e7f70758236bce571cc30269aab775209633e600e0372392e87be72e"
+    },
+    {
+      "path": "lep/у110-2+14.bp",
+      "sha256": "d82fd3861e85479e3e273a6f792a9310c7b08ee89de7bf67809b90b6aabc94c9"
+    },
+    {
+      "path": "lep/у110-2+5.bp",
+      "sha256": "3bbfa3a43108aa8695b45d66629e93e3368c83cdbd4c620a46649b298cacfe84"
+    },
+    {
+      "path": "lep/у110-2+9.bp",
+      "sha256": "0d940f1388cdde0aa61519273e5fdd19196dd7c15d7fa6804cc300771f109eda"
+    },
+    {
+      "path": "lep/у110-2.bp",
+      "sha256": "f4a04f8ea591f86507b8d0ffc601775d39c8a2c9fed030d41ac8a1d6c8aadc05"
+    },
+    {
+      "path": "lep/у220-3+14.bp",
+      "sha256": "981f5707c954a44b90012abf1b7193ffc6f779a23ec8e37530e9dfecafc7eb4c"
+    },
+    {
+      "path": "lep/у220-3+5.bp",
+      "sha256": "6bab49a6cc2416e0e3e66a104177c7d8c37804e1fbbdc2002962306c167d8f4a"
+    },
+    {
+      "path": "lep/у220-3+9.bp",
+      "sha256": "1c3048f745701fa22cfbf1f7654df71a38015ceaac6d906ae30aca0a3e6d3579"
+    },
+    {
+      "path": "lep/у220-3.bp",
+      "sha256": "9a50be35dcf83f0148af8eefdd17650b3775242dab2d894ada8683563486db8b"
+    },
+    {
+      "path": "lep/у2м.bp",
+      "sha256": "ed5b6d2d4376c387926c1ddcc06862ea373fa5229aa0878b4c830e6bf30cc0c0"
+    },
+    {
+      "path": "lep/ум110-2.bp",
+      "sha256": "fb0a4878c3f9fb4afb64dd909af9cd67c6cb8b8f5d6f8eab5b344d09f508e9ad"
+    },
+    {
       "path": "transport/Грузовой транспорт/mercedes-benz_lukoil.bp",
       "sha256": "c88864b95ac3965bbb15425a122266a94c2b7453492907b62d1fb43647349623"
     },
