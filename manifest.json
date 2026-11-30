@@ -2165,10 +2165,6 @@
       "sha256": "d2313fec9c732c5b32633e65d56193efcd3489b8b54322cd34bee9dd7218316e"
     },
     {
-      "path": "lep/test2.bp",
-      "sha256": "08e7a67f9f21e2acc62e6a0e3bbc8e7889836cca77e5b3f7ecb0d82ea0f22751"
-    },
-    {
       "path": "transport/Грузовой транспорт/mercedes-benz_lukoil.bp",
       "sha256": "c88864b95ac3965bbb15425a122266a94c2b7453492907b62d1fb43647349623"
     },
