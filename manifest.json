@@ -3087,6 +3087,50 @@
     {
       "path": "transport/Региональный транспорт/ЮФО/Сочи-Туапсе/школьный_сириуса_sor_ebn_11.1.bp",
       "sha256": "9f197c7ccafc8ad1369a2084c06c833144c3bac88fd39ed10b30bcc35192afa2"
+    },
+    {
+      "path": "jd/metro/metro1.bp",
+      "sha256": "cbbd42c54ee1e9d76811c98cb4f784a637c40c2e704b8af2479c717d53dae454"
+    },
+    {
+      "path": "jd/metro/metro2.bp",
+      "sha256": "2aca46d9306cfcfbe096cc67ca2957e52731d2a0986c9ab41b89e9059424c092"
+    },
+    {
+      "path": "jd/metro/metro3.bp",
+      "sha256": "8c24fd558e05887beab6e57108dd3c2d05b7b06fa955a46ff682b9a085c445f8"
+    },
+    {
+      "path": "jd/metro/metro4.bp",
+      "sha256": "2bcb861393456d7a6098aee4f0a35111aec842c3c28f57962f2e5ecd2b3352f6"
+    },
+    {
+      "path": "jd/rjd/stolb1.bp",
+      "sha256": "181230ed25dc0fea1433045285d66fe49e96d0a5836677d3d41ebf4217c0fdca"
+    },
+    {
+      "path": "jd/rjd/stolb2.bp",
+      "sha256": "ff8a1286e43da9ce618e800adc251fabdc4ff2dcb033d3f8495b5aa66c86bca6"
+    },
+    {
+      "path": "jd/rjd/stolb3.bp",
+      "sha256": "292e803973c4b3ab25e3d9e7ee06c80df4d39081b3f6fbe0d591f557b4b7c1fe"
+    },
+    {
+      "path": "jd/rjd/stolb4.bp",
+      "sha256": "b551fbec78ccc5a3a50e4c3b6356f29c3606fa1e2b4bbee6caddc8d0a1e22e01"
+    },
+    {
+      "path": "jd/rjd/stolb5.bp",
+      "sha256": "143b9fc09f00589ab538225d7f460416f8d171e3555478d3a1ae63b03612aaa1"
+    },
+    {
+      "path": "jd/tram/tram1.bp",
+      "sha256": "2fd76da23cc3567681550bc3cc7f4c1daad0fb77647de4350f046e4c09d285d0"
+    },
+    {
+      "path": "jd/tram/tram2.bp",
+      "sha256": "0fa5865e508f3fc04b4c3e9aedf3225362db02003c9cf9638507cc298b78d4ae"
     }
   ]
 }
