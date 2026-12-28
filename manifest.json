@@ -2569,12 +2569,20 @@
       "sha256": "5a3874126afaff354b4864b8b9bc398539a341e8938a4eb70e374f1ec6686130"
     },
     {
+      "path": "transport/Легковые машины/Синие/blue_car_1.bp",
+      "sha256": "702893670da770d6ef26208c146596c78c72310f1394680385d40cdf6f3847ae"
+    },
+    {
       "path": "transport/Легковые машины/Синие/blue_car_1_22.5.bp",
       "sha256": "f1ce05464a48d6308f0fd66c1d924f5fe9ffc2c3177a77547e2f0fc0472be7d5"
     },
     {
       "path": "transport/Легковые машины/Синие/blue_car_1_45.bp",
       "sha256": "32789f802f2f347041821abc9f3722bf82f079301b3cb7090212b3cc28e6e43d"
+    },
+    {
+      "path": "transport/Легковые машины/Синие/blue_car_2.bp",
+      "sha256": "8d1054e346a9fc74d351956ba3c241eb6219c15510d61d553d2c587ab74bf3e2"
     },
     {
       "path": "transport/Легковые машины/Синие/blue_car_2_22.5.bp",
