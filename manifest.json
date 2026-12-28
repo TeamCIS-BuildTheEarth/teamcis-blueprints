@@ -2417,12 +2417,20 @@
       "sha256": "5e2dfe78fa94931f08b365e80e3bb5b72cba83b54253777a4fa0c57f559de086"
     },
     {
+      "path": "transport/Легковые машины/Красные/red_car_1.bp",
+      "sha256": "8fc7f1062eb81a863830b95e129d8baf164801addcc2e6d307237151aa271ecd"
+    },
+    {
       "path": "transport/Легковые машины/Красные/red_car_1_22.5.bp",
       "sha256": "2e8a6bbf1b929a16a82c6bf882a148e85ef09d5029a871b0023364f78edf391b"
     },
     {
       "path": "transport/Легковые машины/Красные/red_car_1_45.bp",
       "sha256": "4f9bb5c7c80c0768392fa11226beedb4a81d5e6e83acc5b16f09ff2a98f5ffaa"
+    },
+    {
+      "path": "transport/Легковые машины/Красные/red_car_2.bp",
+      "sha256": "8a2bd769bc5a054c645ad8b725513e20103043f9308ce17c3f66ce3af56c3e72"
     },
     {
       "path": "transport/Легковые машины/Красные/red_car_2_22.5.bp",
