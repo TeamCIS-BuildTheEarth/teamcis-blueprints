@@ -2425,6 +2425,10 @@
       "sha256": "ffb0c71b6ae4c47684c5bc4310b1985304512b2a97ae3f6e2a283c59cf0160b0"
     },
     {
+      "path": "transport/Легковые машины/Жёлтые/yellow_car_1.bp",
+      "sha256": "724011f55ea21c51c60df56085a78421525db2d6cee2c1ebdeac58f5051d9db4"
+    },
+    {
       "path": "transport/Легковые машины/Жёлтые/yellow_car_1_22.5.bp",
       "sha256": "ebc66faf6e7f2277ce8d59585924a4f08b0e916328ea5f1035a16427739ae827"
     },
