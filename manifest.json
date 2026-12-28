@@ -2353,12 +2353,20 @@
       "sha256": "5ce81987130be4bcb6f32ed417238755ac34f48e14fa78e02efd313d13232595"
     },
     {
+      "path": "transport/Легковые машины/Белые/white_car_1.bp",
+      "sha256": "e1031c9db5410e7ecd54941c4092de5d72c62d67d1ca86a94e119b50d4edb7e8"
+    },
+    {
       "path": "transport/Легковые машины/Белые/white_car_1_22.5.bp",
       "sha256": "58a6ed9e41536a8da41439577b6073fe21005d078f9d2ea38c9826803d3a416f"
     },
     {
       "path": "transport/Легковые машины/Белые/white_car_1_45.bp",
       "sha256": "54e1f691370e05cf84b592ad88f0f8453f32004f5f74f0edaadb34c03ef680a1"
+    },
+    {
+      "path": "transport/Легковые машины/Белые/white_car_2.bp",
+      "sha256": "3c9d2aa0427bc230c747dd9e42053024f08f642dc3bc9fec72ab9b69f5a3a5cc"
     },
     {
       "path": "transport/Легковые машины/Белые/white_car_2_22.5.bp",
@@ -2369,6 +2377,10 @@
       "sha256": "ca2101949b9cfe828f6a5e8dd6364e12cd0e425d23b4b59aea6a81396fc2fec7"
     },
     {
+      "path": "transport/Легковые машины/Белые/white_car_3.bp",
+      "sha256": "dcfa923c9afaf08f83a7b119a785f31ffc6f603c5495e124ceb089d7d17e8d36"
+    },
+    {
       "path": "transport/Легковые машины/Белые/white_car_3_22.5.bp",
       "sha256": "303dbd7170ba557347b20e8b30f6a486be0db2bf1bf5bd859fd5861bfc3d4886"
     },
@@ -2377,12 +2389,20 @@
       "sha256": "7d22469583b9f759be3f2d0ee7e5a0a8b2e837f880ae8860ad26d419f78950c6"
     },
     {
+      "path": "transport/Легковые машины/Белые/white_car_4.bp",
+      "sha256": "fa766b5e9af549f402521883701eaa0777a89ce10a87c36075200726fdd8105e"
+    },
+    {
       "path": "transport/Легковые машины/Белые/white_car_4_22.5.bp",
       "sha256": "8a73eab6179431211fa6d6447eb2474525cf1161d1e277ab1e49120bfd619059"
     },
     {
       "path": "transport/Легковые машины/Белые/white_car_4_45.bp",
       "sha256": "481d42b8e6843f0826a03e86bd6d479c78dabf3c91d77578157d26468c8bb0bb"
+    },
+    {
+      "path": "transport/Легковые машины/Белые/white_car_5.bp",
+      "sha256": "d02344ec3e433bdea1e517364d5fcb472a8cddaf4113b9aadd159616cbe3bda9"
     },
     {
       "path": "transport/Легковые машины/Белые/white_car_5_22.5.bp",
