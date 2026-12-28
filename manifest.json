@@ -2521,12 +2521,20 @@
       "sha256": "55918b2d3b423c28e9b52dbb33428bcbf56295831a6dd1284bdd6acc8b934eb3"
     },
     {
+      "path": "transport/Легковые машины/Серые/grey_car_1.bp",
+      "sha256": "ec3d6f5ece624ce6b27749d4ad1bbe7e0b76a62db6f5353648e550c853a2e467"
+    },
+    {
       "path": "transport/Легковые машины/Серые/grey_car_1_22.5.bp",
       "sha256": "b2d9264dff5c7e04316a1a4d69033dad2b76edaaa02987cac80d87cbb052f80f"
     },
     {
       "path": "transport/Легковые машины/Серые/grey_car_1_45.bp",
       "sha256": "28304f5360b2dd70756acc04082ca80bc80fea0e0ea122c069d87f5e1758b37c"
+    },
+    {
+      "path": "transport/Легковые машины/Серые/grey_car_2.bp",
+      "sha256": "a09c7686c46e4daf650f60166ed350dea288bdf7659f77383b55ae2c8ca42752"
     },
     {
       "path": "transport/Легковые машины/Серые/grey_car_2_22.5.bp",
@@ -2537,12 +2545,20 @@
       "sha256": "ac124d3dfaf107bc9cddaaa1adaf96dcc320d17299136799cc9d107d2253cdaa"
     },
     {
+      "path": "transport/Легковые машины/Серые/grey_car_3.bp",
+      "sha256": "eb14c78c7e45101db7e256c57b8867e43364c21cd62f6d275d9016b2b5490590"
+    },
+    {
       "path": "transport/Легковые машины/Серые/grey_car_3_22.5.bp",
       "sha256": "2ec4577539faa8128a9cb7783f77dbb5003a4fb99d84d53d25f578d55ec103d4"
     },
     {
       "path": "transport/Легковые машины/Серые/grey_car_3_45.bp",
       "sha256": "135d5831024b6c321a1f04b9abbf0d5fe2a80c7714d34a7cae0f4f5b697017c7"
+    },
+    {
+      "path": "transport/Легковые машины/Серые/grey_car_4.bp",
+      "sha256": "30d1a864f6ba1f7456f730e4e4ae39bb7db92301d29b6625896d0105142cadcd"
     },
     {
       "path": "transport/Легковые машины/Серые/grey_car_4_22.5.bp",
