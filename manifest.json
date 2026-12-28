@@ -2473,54 +2473,6 @@
       "sha256": "2ff501fe26286e27612779be922744afd560c228a16c33fff35ed737dd5c074b"
     },
     {
-      "path": "transport/Легковые машины/Красные/Чёрные/black_car_1.bp",
-      "sha256": "8832378480c01efa10d7727865aef93a39419f302df6018729566db6acfbae3e"
-    },
-    {
-      "path": "transport/Легковые машины/Красные/Чёрные/black_car_1_22.5.bp",
-      "sha256": "1775f3c5e52abe36900964d04eaf7af20cc8cfc0e8ec7e4f6a3d580d736e6389"
-    },
-    {
-      "path": "transport/Легковые машины/Красные/Чёрные/black_car_1_45.bp",
-      "sha256": "5397d371d21bc4368ba2cad30a8b69786ac8fd2a5a2442c76d62f29d59673e22"
-    },
-    {
-      "path": "transport/Легковые машины/Красные/Чёрные/black_car_2.bp",
-      "sha256": "e83c6501c861b5ec7df4aae3d0b3145706a1ad5b8a419df29088a85762e10a85"
-    },
-    {
-      "path": "transport/Легковые машины/Красные/Чёрные/black_car_2_22.5.bp",
-      "sha256": "3bae125c861f3139b33ee1e39a6536045a3c70b82f4baf94134b8a3cde819fc4"
-    },
-    {
-      "path": "transport/Легковые машины/Красные/Чёрные/black_car_2_45.bp",
-      "sha256": "d6c853e1ae66c209c552ad1d1d05fda3035606e91a4c6a1814e8476a4e78a2ae"
-    },
-    {
-      "path": "transport/Легковые машины/Красные/Чёрные/black_car_3.bp",
-      "sha256": "2df52f8438ac50c1c7412aa8a4401246017f0f7665752a1d7514330ddb67d83c"
-    },
-    {
-      "path": "transport/Легковые машины/Красные/Чёрные/black_car_3_22.5.bp",
-      "sha256": "3556ecdd18b5a4f2b4e3faf37d39d3a1e5e84916c7097c11db7ccfba5e82dffc"
-    },
-    {
-      "path": "transport/Легковые машины/Красные/Чёрные/black_car_3_45.bp",
-      "sha256": "11253ca4dc6815e1991b69e494b7d1a4e3e83b263b0a7a1ef01d4cd6ba1b4199"
-    },
-    {
-      "path": "transport/Легковые машины/Красные/Чёрные/black_car_4.bp",
-      "sha256": "439b5b6526a52819d6bc892f952752c7bf4eab1cb7536de3a3af23aaaa3ad3a1"
-    },
-    {
-      "path": "transport/Легковые машины/Красные/Чёрные/black_car_4_22.5.bp",
-      "sha256": "e1dcab1a0f0715fc131fbfdca83ae74262c4aabc8eb614bcd46db5e022d2db96"
-    },
-    {
-      "path": "transport/Легковые машины/Красные/Чёрные/black_car_4_45.bp",
-      "sha256": "55918b2d3b423c28e9b52dbb33428bcbf56295831a6dd1284bdd6acc8b934eb3"
-    },
-    {
       "path": "transport/Легковые машины/Серые/grey_car_1.bp",
       "sha256": "ec3d6f5ece624ce6b27749d4ad1bbe7e0b76a62db6f5353648e550c853a2e467"
     },
