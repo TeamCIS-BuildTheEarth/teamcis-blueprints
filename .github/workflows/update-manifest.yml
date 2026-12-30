@@ -13,6 +13,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-manifest
+  cancel-in-progress: false
+
 jobs:
   update-manifest:
     runs-on: ubuntu-latest
@@ -27,7 +31,7 @@ jobs:
           import json
           from pathlib import Path
 
-          priority = {"trees": 0, "lep": 1, "transport": 2}
+          priority = {"trees": 0, "lep": 1, "transport": 2, "jd": 3}
           root = Path(".")
 
           bp_files = [
@@ -46,10 +50,11 @@ jobs:
 
           items = []
           for p in bp_files:
-              digest = hashlib.sha256(p.read_bytes()).hexdigest()
+              data = p.read_bytes()
               items.append({
                   "path": p.as_posix(),
-                  "sha256": digest,
+                  "sha256": hashlib.sha256(data).hexdigest(),
+                  "size": len(data),
               })
 
           Path("manifest.json").write_text(
@@ -66,5 +71,6 @@ jobs:
           git add manifest.json
           if ! git diff --cached --quiet; then
             git commit -m "Auto-update manifest.json"
+            git pull --rebase
             git push
           fi
